@@ -1,24 +1,61 @@
 <!doctype html>
 <html lang="ru">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devear — студия мобильных игр</title>
-<meta name="description" content="Мобильные игры студии Devear. Игра «Фиш пазл» в RuStore и контакты разработчика.">
+<meta name="description" content="Мобильные головоломки студии Devear. Скачайте Фиш пазл (Fish Sort) и Parking Puzzle в AppGallery или найдите Фиш пазл в RuStore.">
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:1220px;padding:0 5%;font:17px/1.55 Arial,sans-serif;background:#faf9f4;color:#142d37}a{color:inherit;text-underline-offset:5px}header,footer,section,nav,header strong{display:flex;align-items:center;justify-content:space-between;gap:24px}header{padding:30px 0}header strong{font:bold 30px Arial;letter-spacing:-1.6px;gap:10px}i{background:#ff6946;width:36px;height:36px;border-radius:8px 50% 50% 8px;display:grid;place-items:center;transform:rotate(-10deg)}i:after{content:'';border:7px solid white;border-radius:50%}nav a{text-decoration:none;font-weight:bold;font-size:15px}nav a:hover{text-decoration:underline}h1,h2{letter-spacing:-.055em;line-height:1.04;margin:0}h1{font-size:clamp(38px,5.6vw,80px);margin:5% 0 6%;max-width:16em}span{color:#087a72}section{border-radius:36px;background:#10394a;color:white;overflow:hidden;gap:0}article{padding:5%;width:48%}small{font:bold 12px Arial;letter-spacing:2px;color:#90ebd7}h2{font-size:clamp(36px,4.6vw,68px);margin:18px 0}p{margin:0 0 28px}article p{color:#e1f3f5}.btn{display:inline-block;background:#ffdd71;color:#142d37;border-radius:40px;padding:15px 25px;font-weight:bold;text-decoration:none}.btn:hover{background:#ffebac}svg{width:52%;align-self:stretch}footer{margin:5% 0 3%;flex-wrap:wrap}footer a{font-size:clamp(19px,2.4vw,32px);font-weight:bold}details{border-top:1px solid #ccd6d2;padding:22px 0;color:#435760;font-size:15px}summary{cursor:pointer}details p{max-width:760px;margin:18px 0}
-@media(max-width:760px){section,footer{flex-direction:column;align-items:start}article,svg{width:100%}article{padding:8% 7% 0}svg{max-height:340px}header strong{font-size:23px}nav{gap:12px}nav a{font-size:13px}header{gap:6px}h1{margin:6% 0 10%}footer{gap:10px;margin:32px 0}section{border-radius:24px}}
+*{box-sizing:border-box}
+body{max-width:1220px;margin:auto;padding:0 5%;font:17px/1.5 "Segoe UI",Arial,sans-serif;background:#f7f7f2;color:#142d37}
+header,footer,nav,strong,.stores,.btn{display:flex;align-items:center;gap:22px}
+header,footer{justify-content:space-between;padding:26px 0}
+header{border-bottom:1px solid #d6dfdb}
+strong{font:bold 30px Arial;letter-spacing:-1.6px;gap:10px}
+i{background:#ff6946;width:36px;height:36px;border-radius:8px 50% 50% 8px;display:grid;place-items:center;transform:rotate(-10deg)}
+i:after{content:'';border:7px solid white;border-radius:50%}
+a{color:inherit;text-underline-offset:5px}
+nav a,.btn{font-weight:650;font-size:15px;text-decoration:none}
+nav a:hover,footer a:hover{color:#08746d;text-decoration:underline}
+h1,h2{letter-spacing:-.05em;line-height:1.08;margin:0}
+h1{font-size:clamp(36px,5.4vw,70px);margin:40px 0 32px}
+h1 span{color:#078175}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+article{display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:white;box-shadow:0 6px 24px #172e380b,0 0 0 1px #142d370a}
+svg{display:block;width:100%}
+.info{padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;flex:1}
+h2{font-size:clamp(30px,3vw,40px)}
+h2 span{font-size:.6em;letter-spacing:-.03em;color:#527076;white-space:nowrap}
+p{margin:14px 0 26px;color:#425962}
+.stores{margin-top:auto;gap:10px;flex-wrap:wrap}
+.btn{border-radius:14px;background:#142d37;color:white;padding:13px 18px;gap:14px;justify-content:center;transition:background .2s}
+.btn:after{content:'↗';font:20px Arial}
+.btn:hover{background:#08746d}
+footer{margin-top:24px;flex-wrap:wrap}
+footer a{font-size:clamp(19px,2vw,26px);font-weight:bold}
+details{border-top:1px solid #d6dfdb;padding:22px 0;color:#435760;font-size:15px}
+summary{cursor:pointer}details p{max-width:760px;margin:18px 0}
+@media(max-width:800px){
+.games{grid-template-columns:1fr}
+body{max-width:640px}
+header{gap:6px;padding:20px 0}
+strong{font-size:23px}
+nav{gap:14px}nav a{font-size:14px}
+h1{margin:28px 0 24px;font-size:clamp(30px,8.5vw,47px)}
+footer{gap:10px;margin-top:8px}
+.btn{padding:13px 12px;gap:7px;font-size:14px;flex:auto}
+}
 </style>
+</head>
+<body>
 <header><strong><i></i>Devear</strong><nav><a href="#game">Игры</a><a href="#contact">Контакты</a></nav></header>
-<main>
-<h1>Devear — студия<br><span>мобильных игр</span></h1>
-<section id="game">
-<article><small>ГОЛОВОЛОМКА · ANDROID</small>
-<h2>Фиш пазл</h2>
-<p>Переселяйте рыбок из одного аквариума в другой, пока в каждом не останутся рыбки одного цвета. Чем дальше, тем хитрее задачи!</p>
-<a class="btn" href="https://www.rustore.ru/catalog/app/com.funplay.fishsortpuzzle">Открыть в RuStore　↗</a></article>
-<svg viewBox="0 0 520 410" role="img" aria-label="Оранжевые, жёлтые и бирюзовые рыбки в аквариуме">
+<main id="game">
+<h1>Мобильные <span>игры</span></h1>
+<div class="games">
+<article>
+<svg viewBox="0 0 520 270" aria-hidden="true">
 <defs>
-<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#167791"/><stop offset="1" stop-color="#10516b"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#4ddbd6"/><stop offset="1" stop-color="#056193"/></linearGradient>
 <g id="fish">
 <path fill="currentColor" d="M-39 0Q-85-56-74-12Q-69 0-74 12Q-85 56-39 0M-27-22Q-27-66 16-28M-25 23Q-22 54 14 29"/>
 <ellipse rx="53" ry="34" fill="currentColor"/>
@@ -26,18 +63,74 @@
 <circle cx="27" cy="-6" r="13" fill="white"/><circle cx="30" cy="-6" r="7" fill="#102c40"/><circle cx="32" cy="-9" r="2" fill="white"/>
 <path d="M26 13q7 8 15 0" stroke="#102c40" stroke-width="3" stroke-linecap="round" fill="none"/>
 </g></defs>
-<circle cx="258" cy="205" r="186" fill="url(#glass)" stroke="#36879b" stroke-width="2"/>
-<g fill="none" stroke="#81dcea" stroke-width="3" opacity=".7"><circle cx="90" cy="110" r="12"/><circle cx="110" cy="74" r="6"/><circle cx="380" cy="295" r="11"/><circle cx="399" cy="266" r="6"/><circle cx="270" cy="121" r="7"/><circle cx="259" cy="94" r="4"/></g>
-<use href="#fish" color="#ff754d" transform="translate(192 138) rotate(-12) scale(1.24)"/>
-<use href="#fish" color="#ffda59" transform="translate(358 100) rotate(12) scale(-.84 .84)"/>
-<use href="#fish" color="#56e7c7" transform="translate(320 215) rotate(-9) scale(-1.55 1.55)"/>
-<use href="#fish" color="#ffda59" transform="translate(142 263) rotate(9) scale(.91)"/>
-<use href="#fish" color="#ff754d" transform="translate(278 319) rotate(-8) scale(-.76 .76)"/>
-<path fill="#99ffe6" d="M446 92q0 23 19 23-19 0-19 23 0-23-19-23 19 0 19-23M65 290q0 18 15 18-15 0-15 18 0-18-15-18 15 0 15-18"/>
-</svg></section></main>
+
+<rect width="520" height="270" fill="url(#sea)"/>
+<path fill="white" opacity=".12" d="M75 0h95L10 270H0V145zM200 0h30L68 270H40zM367 0h70L290 270h-70z"/>
+<path fill="#07537d" opacity=".45" d="M0 193Q80 185 144 248T412 232Q470 196 520 201V270H0"/>
+<g fill="none" stroke="#aeffff" stroke-width="3" opacity=".8">
+<circle cx="58" cy="73" r="13"/><circle cx="77" cy="41" r="6"/><circle cx="436" cy="186" r="10"/><circle cx="455" cy="158" r="5"/><circle cx="288" cy="87" r="8"/><circle cx="276" cy="62" r="4"/>
+</g>
+<use href="#fish" color="#ff7049" transform="translate(193 115) rotate(-12) scale(1.65)"/>
+<use href="#fish" color="#ffda59" transform="translate(382 70) rotate(12) scale(-.91 .91)"/>
+<use href="#fish" color="#6fffd4" transform="translate(330 189) rotate(-9) scale(-1.22 1.22)"/>
+<use href="#fish" color="#ffda59" transform="translate(127 212) rotate(9) scale(.74)"/>
+<path fill="#fff" d="M460 87q0 23 19 23-19 0-19 23 0-23-19-23 19 0 19-23M50 132q0 18 15 18-15 0-15 18 0-18-15-18 15 0 15-18"/>
+</svg>
+<div class="info">
+<h2>Фиш пазл <span lang="en">/ Fish Sort</span></h2>
+<p>Переселяйте рыбок из одного аквариума в другой, пока в каждом не останутся рыбки одного цвета.</p>
+<div class="stores">
+<a class="btn" href="https://www.rustore.ru/catalog/app/com.funplay.fishsortpuzzle" aria-label="Фиш пазл в RuStore">RuStore</a>
+<a class="btn" href="https://appgallery.huawei.com/app/C120058469" aria-label="Fish Sort в AppGallery">AppGallery</a>
+</div></div>
+</article>
+<article>
+<svg viewBox="0 0 520 270" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9984f5"/><stop offset="1" stop-color="#efd6ff"/></linearGradient>
+<g id="wheel"><circle r="26" fill="#222243"/><circle r="14" fill="#c1c7ef"/><circle r="7" fill="#7373a9"/></g>
+<g id="passenger" fill="currentColor">
+<rect x="-14" width="28" height="38" rx="12"/><circle cy="-4" r="17"/>
+<path stroke="currentColor" stroke-width="10" stroke-linecap="round" d="M-7 27v18M7 27v18"/>
+<path stroke="#262346" stroke-width="4" stroke-linecap="round" d="M-9-5v3M-1-5v3"/>
+</g>
+</defs>
+<rect width="520" height="270" fill="url(#sky)"/>
+<circle cx="395" cy="68" r="42" fill="#ffebae"/>
+<path fill="#8876ca" opacity=".55" d="M0 104h33V67h47v48h37V85h57v26h70V52h54v73h49V92h53v20h33V71h63v44h24v99H0"/>
+<path fill="#655c99" d="M0 200h520v70H0z"/>
+<path stroke="#e0d7ff" stroke-width="7" stroke-dasharray="54 38" d="M0 250h520"/>
+<ellipse cx="198" cy="216" rx="166" ry="12" fill="#42396d"/>
+<rect x="53" y="71" width="282" height="131" rx="28" fill="#ffb628"/>
+<rect x="70" y="62" width="223" height="17" rx="8" fill="#ffdc61"/>
+<path d="M53 152V99Q53 71 81 71H307Q335 71 335 99V152" fill="#ffda54"/>
+<g fill="#292b55">
+<rect x="65" y="88" width="53" height="55" rx="10"/>
+<rect x="126" y="88" width="53" height="55" rx="10"/>
+<rect x="187" y="88" width="53" height="55" rx="10"/>
+<rect x="249" y="88" width="49" height="105" rx="10"/>
+<path d="M308 88q27 0 27 24v31h-27z"/>
+</g>
+<path stroke="#6567a3" stroke-width="7" stroke-linecap="round" d="M80 119l14-17m47 17 14-17m47 17 14-17m49 17 14-17"/>
+<path stroke="#fff4cc" stroke-width="9" d="M53 163h187m69 0h26"/>
+<use href="#wheel" x="109" y="195"/><use href="#wheel" x="215" y="195"/>
+<use href="#passenger" color="#ffcc40" x="373" y="165"/>
+<use href="#passenger" color="#ff715f" x="419" y="165"/>
+<use href="#passenger" color="#5ff2cc" x="465" y="165"/>
+</svg>
+<div class="info">
+<h2 lang="en">Parking Puzzle</h2>
+<p>Подавайте машины под цвет пассажиров в очереди. Продумайте порядок выезда, чтобы на стоянке осталось место для следующей машины.</p>
+<div class="stores">
+<a class="btn" href="https://appgallery.huawei.com/app/C120109185" aria-label="Parking Puzzle в AppGallery">AppGallery</a>
+</div></div>
+</article>
+</div>
+</main>
 <footer id="contact"><div><b>Разработчик и издатель</b><br>ИП Усольцев Андрей Николаевич</div><a href="mailto:fenix72rus@gmail.com">fenix72rus@gmail.com</a></footer>
 <details><summary>Политика конфиденциальности сайта</summary>
 <p>На сайте Devear нет форм регистрации, рекламных трекеров и счётчиков посещений. Для обеспечения безопасности хостинг GitHub Pages регистрирует IP-адреса посетителей. Подробнее в <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">документации GitHub</a>.</p>
 <p>Если вы напишете разработчику, он получит ваш адрес электронной почты и содержание письма для ответа на обращение. Вопросы об обработке данных можно отправить на <a href="mailto:fenix72rus@gmail.com">fenix72rus@gmail.com</a>.</p>
-<p>Эта политика относится только к сайту Devear. Условия обработки данных в игре и магазине RuStore регулируются отдельно.</p></details>
+<p>Эта политика относится только к сайту Devear. Условия обработки данных в играх и магазинах RuStore и AppGallery регулируются отдельно.</p></details>
+</body>
 </html>
