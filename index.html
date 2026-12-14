@@ -22,15 +22,34 @@ h1{font-size:clamp(36px,5.4vw,70px);margin:40px 0 32px}
 h1 span{color:#078175}
 .games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
 article{display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:white;box-shadow:0 6px 24px #172e380b,0 0 0 1px #142d370a}
-svg{display:block;width:100%}
+@font-face{font-family:Nunito;src:url(media/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
+h1,h2,strong,.btn{font-family:Nunito,"Segoe UI",sans-serif;font-weight:800}
+.cover{display:grid;place-items:center;aspect-ratio:16/9;position:relative;overflow:hidden}
+.cover:focus-visible{outline:4px solid #ffbd38;outline-offset:-5px}
+.cover img{display:block;width:100%}
+.sea{background:url(media/reef.webp) center bottom / 100% auto no-repeat,url(media/surface-light.webp) center top / cover no-repeat,linear-gradient(#1baadf,#043887)}
+.cover .icon{position:absolute;width:37%;border-radius:24%;box-shadow:0 10px 24px #02214f47;transition:scale .2s}
+.cover:hover .icon{scale:1.04}
+.cover .bus{width:21%;bottom:7%;left:5%;border:3px solid white}
+.orb{position:absolute;display:grid;place-items:center;background:url(media/bubble.webp) center/contain no-repeat;aspect-ratio:1;width:22%;right:6%;top:10%}
+.orb img{width:65%}
+.purple{left:8%;top:39%;width:18%;transform:scaleX(-1)}
+h2 a{text-decoration:none}
+h2 a:hover{color:#08746d}
+.more{font:bold 15px "Segoe UI",sans-serif;color:#006c64;margin-bottom:20px;align-self:start}
+
 .info{padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column;flex:1}
 h2{font-size:clamp(30px,3vw,40px)}
 h2 span{font-size:.6em;letter-spacing:-.03em;color:#527076;white-space:nowrap}
-p{margin:14px 0 26px;color:#425962}
-.stores{margin-top:auto;gap:10px;flex-wrap:wrap}
-.btn{border-radius:14px;background:#142d37;color:white;padding:13px 18px;gap:14px;justify-content:center;transition:background .2s}
-.btn:after{content:'↗';font:20px Arial}
-.btn:hover{background:#08746d}
+p{margin:14px 0 12px;color:#425962}
+.stores{margin-top:auto;gap:8px;flex-wrap:wrap}
+.btn{border-radius:13px;background:linear-gradient(135deg,#18476f,#112e49);color:white;padding:10px 13px;gap:8px;line-height:1.12;font-size:17px}
+.btn img{width:32px}
+.btn small{display:block;font:12px/1.3 "Segoe UI",sans-serif;color:#f1f5ff}
+.huawei{background:linear-gradient(135deg,#63293d,#3a1c30)}
+.vk{background:linear-gradient(135deg,#1056a1,#0c407c)}
+.btn:hover{filter:brightness(1.25)}
+@media(min-width:801px) and (max-width:1060px){.stores{display:grid;grid-template-columns:1fr 1fr}.btn{padding:9px 6px;font-size:15px}}
 footer{margin-top:24px;flex-wrap:wrap}
 footer a{font-size:clamp(19px,2vw,26px);font-weight:bold}
 details{border-top:1px solid #d6dfdb;padding:22px 0;color:#435760;font-size:15px}
@@ -43,7 +62,7 @@ strong{font-size:23px}
 nav{gap:14px}nav a{font-size:14px}
 h1{margin:28px 0 24px;font-size:clamp(30px,8.5vw,47px)}
 footer{gap:10px;margin-top:8px}
-.btn{padding:13px 12px;gap:7px;font-size:14px;flex:auto}
+.btn{padding:10px 9px;gap:7px;font-size:15px}
 }
 </style>
 </head>
@@ -53,76 +72,32 @@ footer{gap:10px;margin-top:8px}
 <h1>Мобильные <span>игры</span></h1>
 <div class="games">
 <article>
-<svg viewBox="0 0 520 270" aria-hidden="true">
-<defs>
-<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#4ddbd6"/><stop offset="1" stop-color="#056193"/></linearGradient>
-<g id="fish">
-<path fill="currentColor" d="M-39 0Q-85-56-74-12Q-69 0-74 12Q-85 56-39 0M-27-22Q-27-66 16-28M-25 23Q-22 54 14 29"/>
-<ellipse rx="53" ry="34" fill="currentColor"/>
-<path d="M-19-28Q-37 0-19 28M0-31Q-16 0 0 31" fill="none" stroke="#fff" opacity=".42" stroke-width="9"/>
-<circle cx="27" cy="-6" r="13" fill="white"/><circle cx="30" cy="-6" r="7" fill="#102c40"/><circle cx="32" cy="-9" r="2" fill="white"/>
-<path d="M26 13q7 8 15 0" stroke="#102c40" stroke-width="3" stroke-linecap="round" fill="none"/>
-</g></defs>
-
-<rect width="520" height="270" fill="url(#sea)"/>
-<path fill="white" opacity=".12" d="M75 0h95L10 270H0V145zM200 0h30L68 270H40zM367 0h70L290 270h-70z"/>
-<path fill="#07537d" opacity=".45" d="M0 193Q80 185 144 248T412 232Q470 196 520 201V270H0"/>
-<g fill="none" stroke="#aeffff" stroke-width="3" opacity=".8">
-<circle cx="58" cy="73" r="13"/><circle cx="77" cy="41" r="6"/><circle cx="436" cy="186" r="10"/><circle cx="455" cy="158" r="5"/><circle cx="288" cy="87" r="8"/><circle cx="276" cy="62" r="4"/>
-</g>
-<use href="#fish" color="#ff7049" transform="translate(193 115) rotate(-12) scale(1.65)"/>
-<use href="#fish" color="#ffda59" transform="translate(382 70) rotate(12) scale(-.91 .91)"/>
-<use href="#fish" color="#6fffd4" transform="translate(330 189) rotate(-9) scale(-1.22 1.22)"/>
-<use href="#fish" color="#ffda59" transform="translate(127 212) rotate(9) scale(.74)"/>
-<path fill="#fff" d="M460 87q0 23 19 23-19 0-19 23 0-23-19-23 19 0 19-23M50 132q0 18 15 18-15 0-15 18 0-18-15-18 15 0 15-18"/>
-</svg>
+<a class="cover sea" href="/fish-sort-legal/" aria-label="Открыть страницу Fish Sort">
+  <img class="icon" src="media/game-icon.webp" alt="">
+  <span class="orb"><img src="media/pink-fish.webp" alt=""></span>
+  <span class="orb purple"><img src="media/purple-fish.webp" alt=""></span>
+</a>
 <div class="info">
-<h2>Фиш пазл <span lang="en">/ Fish Sort</span></h2>
+<h2><a href="/fish-sort-legal/">Фиш пазл <span lang="en">/ Fish Sort</span></a></h2>
 <p>Переселяйте рыбок из одного аквариума в другой, пока в каждом не останутся рыбки одного цвета.</p>
+<a class="more" href="/fish-sort-legal/">Об игре →</a>
 <div class="stores">
-<a class="btn" href="https://www.rustore.ru/catalog/app/com.funplay.fishsortpuzzle" aria-label="Фиш пазл в RuStore">RuStore</a>
-<a class="btn" href="https://appgallery.huawei.com/app/C120058469" aria-label="Fish Sort в AppGallery">AppGallery</a>
+<a class="btn" href="https://www.rustore.ru/catalog/app/com.funplay.fishsortpuzzle" aria-label="Фиш пазл в RuStore"><img src="media/rustore.svg" alt=""><span><small>Скачать в</small>RuStore</span></a>
+<a class="btn huawei" href="https://appgallery.huawei.com/app/C120058469" aria-label="Fish Sort в AppGallery"><img src="media/appgallery.svg" alt=""><span><small>Скачать в</small>AppGallery</span></a>
+<a class="btn vk" href="https://vk.ru/app54927728" aria-label="Fish Sort в ВК Играх"><img src="media/vk.svg" alt=""><span><small>Играть в</small>ВК Игры</span></a>
 </div></div>
 </article>
 <article>
-<svg viewBox="0 0 520 270" aria-hidden="true">
-<defs>
-<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9984f5"/><stop offset="1" stop-color="#efd6ff"/></linearGradient>
-<g id="wheel"><circle r="26" fill="#222243"/><circle r="14" fill="#c1c7ef"/><circle r="7" fill="#7373a9"/></g>
-<g id="passenger" fill="currentColor">
-<rect x="-14" width="28" height="38" rx="12"/><circle cy="-4" r="17"/>
-<path stroke="currentColor" stroke-width="10" stroke-linecap="round" d="M-7 27v18M7 27v18"/>
-<path stroke="#262346" stroke-width="4" stroke-linecap="round" d="M-9-5v3M-1-5v3"/>
-</g>
-</defs>
-<rect width="520" height="270" fill="url(#sky)"/>
-<circle cx="395" cy="68" r="42" fill="#ffebae"/>
-<path fill="#8876ca" opacity=".55" d="M0 104h33V67h47v48h37V85h57v26h70V52h54v73h49V92h53v20h33V71h63v44h24v99H0"/>
-<path fill="#655c99" d="M0 200h520v70H0z"/>
-<path stroke="#e0d7ff" stroke-width="7" stroke-dasharray="54 38" d="M0 250h520"/>
-<ellipse cx="198" cy="216" rx="166" ry="12" fill="#42396d"/>
-<rect x="53" y="71" width="282" height="131" rx="28" fill="#ffb628"/>
-<rect x="70" y="62" width="223" height="17" rx="8" fill="#ffdc61"/>
-<path d="M53 152V99Q53 71 81 71H307Q335 71 335 99V152" fill="#ffda54"/>
-<g fill="#292b55">
-<rect x="65" y="88" width="53" height="55" rx="10"/>
-<rect x="126" y="88" width="53" height="55" rx="10"/>
-<rect x="187" y="88" width="53" height="55" rx="10"/>
-<rect x="249" y="88" width="49" height="105" rx="10"/>
-<path d="M308 88q27 0 27 24v31h-27z"/>
-</g>
-<path stroke="#6567a3" stroke-width="7" stroke-linecap="round" d="M80 119l14-17m47 17 14-17m47 17 14-17m49 17 14-17"/>
-<path stroke="#fff4cc" stroke-width="9" d="M53 163h187m69 0h26"/>
-<use href="#wheel" x="109" y="195"/><use href="#wheel" x="215" y="195"/>
-<use href="#passenger" color="#ffcc40" x="373" y="165"/>
-<use href="#passenger" color="#ff715f" x="419" y="165"/>
-<use href="#passenger" color="#5ff2cc" x="465" y="165"/>
-</svg>
+<a class="cover" href="/parking-puzzle/" aria-label="Открыть страницу Parking Puzzle">
+  <img src="media/parking-scene.webp" srcset="media/parking-scene-small.webp 640w, media/parking-scene.webp 1120w" sizes="(max-width:800px) 90vw, 525px" alt="">
+  <img class="icon bus" src="media/bus.webp" alt="">
+</a>
 <div class="info">
-<h2 lang="en">Parking Puzzle</h2>
-<p>Подавайте машины под цвет пассажиров в очереди. Продумайте порядок выезда, чтобы на стоянке осталось место для следующей машины.</p>
+<h2 lang="en"><a href="/parking-puzzle/">Parking Puzzle</a></h2>
+<p>Освобождайте выезд с парковки и подавайте автобусы к пассажирам нужного цвета.</p>
+<a class="more" href="/parking-puzzle/">Об игре →</a>
 <div class="stores">
-<a class="btn" href="https://appgallery.huawei.com/app/C120109185" aria-label="Parking Puzzle в AppGallery">AppGallery</a>
+<a class="btn huawei" href="https://appgallery.huawei.com/app/C120109185" aria-label="Parking Puzzle в AppGallery"><img src="media/appgallery.svg" alt=""><span><small>Скачать в</small>AppGallery</span></a>
 </div></div>
 </article>
 </div>
